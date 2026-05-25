@@ -1,0 +1,14 @@
+{
+  "name": "daily-6am-hello-routine",
+  "version": "1.0.0",
+  "description": "Send a hello/good morning message every day at 6AM using Haiku 4.5",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "node-cron": "^3.0.2"
+  }
+}
